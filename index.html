@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>EagleWearLiner 1.6.14 · Hanwha</title>
-<meta name="description" content="Download EagleWearLiner 1.6.14 for Android and the latest device firmware.">
+<title>EagleWearLiner 1.6.15 · Hanwha</title>
+<meta name="description" content="Download EagleWearLiner 1.6.15 for Android and the latest device firmware.">
 <meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="HATS_BI_logo.png">
+<link rel="apple-touch-icon" href="HATS_BI_logo.png">
 <style>
 :root{
   --orange:#F37321; --orange-deep:#E8590C; --amber:#FDB813; --flame:#EF4123;
@@ -25,7 +27,11 @@ a{color:inherit;text-decoration:none}
 .nav{position:fixed;inset:0 0 auto;z-index:50;height:52px;background:rgba(0,0,0,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
 .nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;align-items:center;gap:10px;color:#f5f5f7;font-weight:600;font-size:15px;letter-spacing:-.01em}
-.brand-mark{width:22px;height:22px;border-radius:50%;background:conic-gradient(from 200deg,var(--amber),var(--orange),var(--flame),var(--amber));box-shadow:0 0 18px rgba(243,115,33,.55)}
+/* HATS emblem: the left part of HATS_BI.png, clipped by its box (emblem is ~1.36:1). */
+.emblem{--h:22px;display:inline-block;flex:none;overflow:hidden;height:var(--h);width:calc(var(--h)*1.36)}
+.emblem img{display:block;height:100%;width:auto;max-width:none}
+.hero-emblem{--h:84px;margin:0 auto 26px;display:block;filter:drop-shadow(0 0 28px rgba(243,115,33,.55));animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 .brand small{color:#a1a1a6;font-weight:400;font-size:12px;margin-left:2px}
 .nav-links{display:flex;align-items:center;gap:28px;font-size:12.5px;color:#d2d2d7}
 .nav-links a:hover{color:#fff}
@@ -110,8 +116,10 @@ section.block{padding:120px 0}
 .band h2{font-size:clamp(34px,5vw,52px);font-weight:700;letter-spacing:-.035em}
 .band p{margin-top:12px;color:#a1a1a6;font-size:19px}
 
-footer{background:#f5f5f7;color:var(--ink-3);font-size:12px;padding:28px 0 40px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+footer{background:#f5f5f7;color:var(--ink-3);font-size:12px;padding:0 0 40px}
+.footer-brand{display:flex;justify-content:center;padding:56px 0 40px}
+.footer-brand img{height:40px;width:auto;opacity:.92}
+footer .wrap.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:18px}
 footer code{font-family:var(--mono)}
 
 /* Reveal on scroll */
@@ -138,11 +146,11 @@ footer code{font-family:var(--mono)}
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>EagleWearLiner <small>by Hanwha</small></a>
+    <a class="brand" href="#top"><span class="emblem" aria-hidden="true"><img src="HATS_BI.png" alt=""></span>EagleWearLiner <small>by Hanwha As a Total Solution - Hanwha Corporation Global</small></a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#integrity">Integrity</a>
       <a href="#firmware">Firmware</a>
-      <a class="nav-cta" href="https://hanwha-DBS.github.io/EagleWearLinerPages/eaglewearliner_v1.6.14.apk">Download</a>
+      <a class="nav-cta" href="https://hanwha-DBS.github.io/EagleWearLinerPages/eaglewearliner_v1.6.15.apk">Download</a>
     </nav>
   </div>
 </header>
@@ -150,27 +158,28 @@ footer code{font-family:var(--mono)}
 <main id="top">
   <section class="hero">
     <div class="wrap">
-      <span class="eyebrow"><span class="dot"></span>Version 1.6.14 is now available</span>
-      <h1>EagleWear <span class="grad">Liner.</span></h1>
+      <span class="emblem hero-emblem"><img src="HATS_BI.png" alt="HATS"></span>
+      <span class="eyebrow"><span class="dot"></span>Version 1.6.15 is now available</span>
+      <h1>EagleWear <span class="grad">Liner</span></h1>
       <p class="lead">The companion app for EagleWear devices. Signed, verified and ready to install on Android.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://hanwha-DBS.github.io/EagleWearLinerPages/eaglewearliner_v1.6.14.apk" download>
+        <a class="btn btn-primary" href="https://hanwha-DBS.github.io/EagleWearLinerPages/eaglewearliner_v1.6.15.apk" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
           Download for Android
         </a>
         <a class="btn btn-ghost" href="#integrity">Verify checksum &rsaquo;</a>
       </div>
-      <p class="meta-line">eaglewearliner_v1.6.14.apk &middot; Released 2026-12-09</p>
+      <p class="meta-line">eaglewearliner_v1.6.15.apk &middot; Released 2026-12-09</p>
     </div>
   </section>
 
   <section class="stats" aria-label="Release details">
     <div class="wrap">
       <div class="stats-grid">
-        <div class="stat reveal"><div class="k">Version</div><div class="v">1.6.14</div></div>
+        <div class="stat reveal"><div class="k">Version</div><div class="v">1.6.15</div></div>
         <div class="stat reveal"><div class="k">Platform</div><div class="v">Android</div></div>
         <div class="stat reveal"><div class="k">Released</div><div class="v">2026-12-09</div></div>
-        <div class="stat reveal"><div class="k">Build</div><div class="v mono">084bd70</div></div>
+        <div class="stat reveal"><div class="k">Build</div><div class="v mono">1ccdf2e</div></div>
       </div>
     </div>
   </section>
@@ -184,21 +193,21 @@ footer code{font-family:var(--mono)}
       </div>
       <div class="card verify reveal">
         <div class="field">
-          <div class="label">SHA-256 &middot; eaglewearliner_v1.6.14.apk</div>
-          <div class="hash"><code id="apk-sha">4530ec7256982de4e41dcb39118c92d8d5cbecab0671bb5266d65395f8fa1f1f</code><button class="copy" type="button" data-copy="apk-sha">Copy</button></div>
+          <div class="label">SHA-256 &middot; eaglewearliner_v1.6.15.apk</div>
+          <div class="hash"><code id="apk-sha">bd50413a0a2136a4d8da41e135acf27bfbf0dbfbc92348bda413e7373c68d68b</code><button class="copy" type="button" data-copy="apk-sha">Copy</button></div>
         </div>
         <div class="field">
           <div class="label">Commit</div>
-          <div class="hash"><code id="commit-sha">084bd70c018be3fc02fe0cde75c45ceb4ba57d41</code><button class="copy" type="button" data-copy="commit-sha">Copy</button></div>
+          <div class="hash"><code id="commit-sha">1ccdf2e0ea558453332651ddca29f1d8e0aa9a36</code><button class="copy" type="button" data-copy="commit-sha">Copy</button></div>
         </div>
         <div class="field">
           <div class="label">Verify on your computer</div>
-          <div class="hash"><code id="verify-cmd">sha256sum -c eaglewearliner_v1.6.14.apk.sha</code><button class="copy" type="button" data-copy="verify-cmd">Copy</button></div>
+          <div class="hash"><code id="verify-cmd">sha256sum -c eaglewearliner_v1.6.15.apk.sha</code><button class="copy" type="button" data-copy="verify-cmd">Copy</button></div>
         </div>
         <div class="links">
-          <a class="chip" href="https://hanwha-DBS.github.io/EagleWearLinerPages/eaglewearliner_v1.6.14.apk.sha">Checksum file</a>
+          <a class="chip" href="https://hanwha-DBS.github.io/EagleWearLinerPages/eaglewearliner_v1.6.15.apk.sha">Checksum file</a>
           <a class="chip" href="version.json">version.json</a>
-          <a class="chip" href="https://hanwha-DBS.github.io/EagleWearLinerPages/eaglewearliner_v1.6.14.apk">APK</a>
+          <a class="chip" href="https://hanwha-DBS.github.io/EagleWearLinerPages/eaglewearliner_v1.6.15.apk">APK</a>
         </div>
       </div>
     </div>
@@ -240,16 +249,17 @@ footer code{font-family:var(--mono)}
   <section class="band">
     <div class="wrap reveal">
       <h2>Ready when you are.</h2>
-      <p>EagleWearLiner 1.6.14 for Android.</p>
-      <div class="actions"><a class="btn btn-primary" href="https://hanwha-DBS.github.io/EagleWearLinerPages/eaglewearliner_v1.6.14.apk" download>Download now</a></div>
+      <p>EagleWearLiner 1.6.15 for Android.</p>
+      <div class="actions"><a class="btn btn-primary" href="https://hanwha-DBS.github.io/EagleWearLinerPages/eaglewearliner_v1.6.15.apk" download>Download now</a></div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap footer-brand"><img src="HATS_BI.png" alt="HATS &middot; Hanwha As a Total Solution"></div>
+  <div class="wrap legal">
     <span>&copy; 2026 Hanwha. All rights reserved.</span>
-    <span>Build <code>084bd70</code> &middot; v1.6.14</span>
+    <span>Build <code>1ccdf2e</code> &middot; v1.6.15</span>
   </div>
 </footer>
 
